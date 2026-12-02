@@ -10,7 +10,7 @@ name: "assets-watchdog — страж релизных ассетов"
 
 on:
   schedule:
-    - cron: "31 3 * * 6"
+    - cron: "38 5 * * 6"
   workflow_dispatch:
 
 permissions:
