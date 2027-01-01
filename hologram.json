@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "release-vault",
@@ -397,6 +397,30 @@
    "name": "door-zero",
    "desc": "Door Zero: дверь без контента. PID 0 системы: удаление ломает boot. GET -> 204, POST/PUT -> 403 Void.",
    "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "hologram",
+   "desc": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 90 репо вселенной (сверка 09.12, было 87 — факт census 2026-12-09: 91 публичных, 1 fork) — РАССИНХРОН-2 закрыт журналом lex-d",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "lean-canon",
+   "desc": "КНИГА LEAN-КАНОНА",
+   "lang": "Lean",
+   "cluster": ""
+  },
+  {
+   "name": "nemoy-svidetel",
+   "desc": "НЕМОЙ СВИДЕТЕЛЬ · Genesis Engine — свидетель = сведёт. Branch Reconciliation Engine v0.8.3: неразрушающее сведение ветвей становления. H_до ⊆ H_после.",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "polymath-stckg-core",
+   "desc": "ST-CKG → Lean 4 bridge contract: 11 machine-verified theorems, 0 sorry, kernel-audited axiom surface. GATE 7R runs as CI — the contract defends itself.",
+   "lang": "Lean",
    "cluster": ""
   }
  ]
